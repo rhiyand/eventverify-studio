@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c6cff"/>
+      <stop offset="1" stop-color="#37d99a"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="#131830" stroke="url(#g)" stroke-width="6"/>
+  <!-- trophy cup -->
+  <path d="M88 62 h64 v34 c0 22 -14 36 -32 36 c-18 0 -32 -14 -32 -36 z" fill="none" stroke="url(#g)" stroke-width="9" stroke-linejoin="round"/>
+  <!-- handles -->
+  <path d="M88 70 h-14 c-8 0 -12 6 -11 14 c1 12 11 22 25 24" fill="none" stroke="url(#g)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M152 70 h14 c8 0 12 6 11 14 c-1 12 -11 22 -25 24" fill="none" stroke="url(#g)" stroke-width="9" stroke-linecap="round"/>
+  <!-- stem and base -->
+  <path d="M120 132 v16" stroke="url(#g)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M96 162 h48" stroke="url(#g)" stroke-width="9" stroke-linecap="round"/>
+  <!-- checkmark badge -->
+  <circle cx="176" cy="176" r="36" fill="#37d99a"/>
+  <path d="M159 176 l12 12 l24 -26" stroke="#0b0e1a" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
